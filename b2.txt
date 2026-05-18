@@ -1,0 +1,33 @@
+1.
+HTTP request
+method: Post
+URL: /api/sanpham
+
+Headers:
+Host: example.com
+Content-Type: application/json
+Authorization: Bearer abc123
+Content-Length: 48
+
+Body
+{"ten":"Laptop","gia":15000000,"tonkho":10}
+
+2.
+HTTP response co Header, Body
+
+. Status Code 201 thuộc nhóm nào?
+Thuộc nhóm 2xx Success
+Ý nghĩa:
+Request đã được xử lý thành công.
+Server đã tạo mới tài nguyên.
+
+3.
+Nếu không tồn tại thì trả về mã 404 Not Found
+
+4.
+Mã trạng thái thường dùng:
+
+500 Internal Server Error
+Thuộc nhóm 5xx Server Error.
+Nghĩa là server gặp lỗi nội bộ trong quá trình xử lý request.
+
